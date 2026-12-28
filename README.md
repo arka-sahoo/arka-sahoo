@@ -1,7 +1,7 @@
 # Hi, I'm Arka Sahoo!
 
 ### I am learning many types of new technical skills. I like to solve problems and help others.
-### Some programming languages that I use/used for coding are Java, Python, COBOL, HTML, CSS and Javascript.
+### Some programming languages that I use/used for coding are Java, Python, C, COBOL, HTML, CSS and Javascript.
 
 # Recent projects:
 
